@@ -1,3 +1,3 @@
 ﻿[
-  {"symbol":"SQQQ","action":"COVER","isEntry":"FALSE","signalDate":"2026-11-25 00:00:00","entryPrice":35.592,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Reversion Profit Target","orderType":"Limit","signalStatus":"Staged","weight":0.840420407329153}
+  {"symbol":"SQQQ","action":"COVER","isEntry":"FALSE","signalDate":"2026-11-27 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Reversion Exit","orderType":"Market","signalStatus":"Staged","weight":0.012263302777762}
 ]
