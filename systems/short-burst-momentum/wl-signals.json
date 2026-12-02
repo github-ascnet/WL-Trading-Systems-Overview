@@ -1,5 +1,6 @@
 ﻿[
-  {"symbol":"URA","action":"BUY","isEntry":"TRUE","signalDate":"2026-11-30 00:00:00","entryPrice":30.1384,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Buy 1.00% above Close","orderType":"Stop","signalStatus":"Staged","weight":0.985192385272836},
-  {"symbol":"COPX","action":"BUY","isEntry":"TRUE","signalDate":"2026-11-30 00:00:00","entryPrice":63.0543,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Buy 1.00% above Close","orderType":"Stop","signalStatus":"Staged","weight":0.72240685469348},
-  {"symbol":"BOTZ","action":"SELL","isEntry":"FALSE","signalDate":"2026-11-30 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Sell at Market","orderType":"Market","signalStatus":"Staged","weight":0.542660893788537}
+  {"symbol":"URA","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-01 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Sell at Market","orderType":"Market","signalStatus":"Staged","weight":0.592768828776202},
+  {"symbol":"SMH","action":"BUY","isEntry":"TRUE","signalDate":"2026-12-01 00:00:00","entryPrice":471.8013,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Buy 1.00% above Close","orderType":"Stop","signalStatus":"Staged","weight":0.249979224080255},
+  {"symbol":"COPX","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-01 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Sell at Market","orderType":"Market","signalStatus":"Staged","weight":0.025414995476665},
+  {"symbol":"BOTZ","action":"BUY","isEntry":"TRUE","signalDate":"2026-12-01 00:00:00","entryPrice":31.5726,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Buy 1.00% above Close","orderType":"Stop","signalStatus":"Staged","weight":0.019763782772262}
 ]
