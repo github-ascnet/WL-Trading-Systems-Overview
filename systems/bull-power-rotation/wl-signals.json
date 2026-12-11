@@ -1,6 +1,6 @@
 ﻿[
-  {"symbol":"UST","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-04 00:00:00","entryPrice":36.828704,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Stop","orderType":"Stop","signalStatus":"Staged","weight":0.785138789201985},
-  {"symbol":"BITU","action":"BUY","isEntry":"TRUE","signalDate":"2026-12-04 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Rotation","orderType":"Market","signalStatus":"Staged","weight":0.476295671801695},
-  {"symbol":"ULE","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-04 00:00:00","entryPrice":10.920308,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Stop","orderType":"Stop","signalStatus":"Staged","weight":0.371035713080072},
-  {"symbol":"UBT","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-04 00:00:00","entryPrice":26.7904,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Stop","orderType":"Stop","signalStatus":"Staged","weight":0.363318943580729}
+  {"symbol":"SSO","action":"BUY","isEntry":"TRUE","signalDate":"2026-12-11 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Rotation","orderType":"Market","signalStatus":"Staged","weight":0.614846102924808},
+  {"symbol":"ULE","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-11 00:00:00","entryPrice":10.920308,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Stop","orderType":"Stop","signalStatus":"Staged","weight":0.49972108938805},
+  {"symbol":"UGE","action":"BUY","isEntry":"TRUE","signalDate":"2026-12-11 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Rotation","orderType":"Market","signalStatus":"Staged","weight":0.387425325088998},
+  {"symbol":"UPW","action":"BUY","isEntry":"TRUE","signalDate":"2026-12-11 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Rotation","orderType":"Market","signalStatus":"Staged","weight":0.278601707220124}
 ]
