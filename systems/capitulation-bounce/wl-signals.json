@@ -1,3 +1,3 @@
 ﻿[
-  {"symbol":"ROST","action":"BUY","isEntry":"TRUE","signalDate":"2026-12-10 00:00:00","entryPrice":189.96,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"","orderType":"Limit","signalStatus":"Staged","weight":-27.0990820674614}
+  {"symbol":"ROST","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-11 00:00:00","entryPrice":189.96,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Breakeven","orderType":"Limit","signalStatus":"Staged","weight":0.489862417391535}
 ]
