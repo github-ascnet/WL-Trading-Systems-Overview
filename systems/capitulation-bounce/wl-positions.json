@@ -1,4 +1,8 @@
 ﻿[
+  {"symbol":"MSTR","entryDate":"2026-12-16","exitDate":null,"entryPrice":55.22,"exitPrice":null,"qty":472,"pl":-763.511919999998,"plPercent":-2.92939152480984,"isOpen":true },
+  {"symbol":"ADBE","entryDate":"2026-12-16","exitDate":null,"entryPrice":196,"exitPrice":null,"qty":135,"pl":699.57,"plPercent":2.64387755102041,"isOpen":true },
+  {"symbol":"GILD","entryDate":"2026-12-16","exitDate":null,"entryPrice":152.61,"exitPrice":null,"qty":173,"pl":441.789234999999,"plPercent":1.67334709389948,"isOpen":true },
+  {"symbol":"ROST","entryDate":"2026-12-16","exitDate":null,"entryPrice":192.05,"exitPrice":null,"qty":139,"pl":812.312525,"plPercent":3.04294454569122,"isOpen":true },
   {"symbol":"ROST","entryDate":"2026-12-11","exitDate":"2026-12-14","entryPrice":189.96,"exitPrice":192.93,"qty":139,"pl":386.219145,"plPercent":1.46270530638029,"isOpen":false },
   {"symbol":"NVDA","entryDate":"2026-11-20","exitDate":"2026-11-23","entryPrice":143.54,"exitPrice":167.08,"qty":183,"pl":4279.39827,"plPercent":16.2914100599136,"isOpen":false },
   {"symbol":"MELI","entryDate":"2026-11-20","exitDate":"2026-11-23","entryPrice":1337.37,"exitPrice":1413.07,"qty":19,"pl":1412.17082,"plPercent":5.55753306863471,"isOpen":false },

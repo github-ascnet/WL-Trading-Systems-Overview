@@ -1,6 +1,6 @@
 ﻿[
-  {"symbol":"MSTR","action":"BUY","isEntry":"TRUE","signalDate":"2026-12-15 00:00:00","entryPrice":56.76,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"","orderType":"Limit","signalStatus":"Staged","weight":-25.8130737514355},
-  {"symbol":"ADBE","action":"BUY","isEntry":"TRUE","signalDate":"2026-12-15 00:00:00","entryPrice":198.12,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"","orderType":"Limit","signalStatus":"Staged","weight":-29.994011388671},
-  {"symbol":"GILD","action":"BUY","isEntry":"TRUE","signalDate":"2026-12-15 00:00:00","entryPrice":154.43,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"","orderType":"Limit","signalStatus":"Staged","weight":-30.1121947826843},
-  {"symbol":"ROST","action":"BUY","isEntry":"TRUE","signalDate":"2026-12-15 00:00:00","entryPrice":192.51,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"","orderType":"Limit","signalStatus":"Staged","weight":-30.8605849589769}
+  {"symbol":"ROST","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-16 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Profit","orderType":"Market","signalStatus":"Staged","weight":0.830327984681093},
+  {"symbol":"MSTR","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-16 00:00:00","entryPrice":55.22,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Breakeven","orderType":"Limit","signalStatus":"Staged","weight":0.551462994437975},
+  {"symbol":"GILD","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-16 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Profit","orderType":"Market","signalStatus":"Staged","weight":0.291969499186051},
+  {"symbol":"ADBE","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-16 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Profit","orderType":"Market","signalStatus":"Staged","weight":0.068800860601378}
 ]
