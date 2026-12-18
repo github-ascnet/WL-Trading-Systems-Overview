@@ -1,3 +1,3 @@
 ﻿[
-  {"symbol":"SQQQ","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-16 00:00:00","entryPrice":52.024,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Momentum Profit Target","orderType":"Limit","signalStatus":"Staged","weight":0.201003105760479}
+  {"symbol":"SQQQ","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-17 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Momentum Exit","orderType":"Market","signalStatus":"Staged","weight":0.853747684729092}
 ]
