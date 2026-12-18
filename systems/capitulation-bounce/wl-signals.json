@@ -1,6 +1,3 @@
 ﻿[
-  {"symbol":"ROST","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-16 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Profit","orderType":"Market","signalStatus":"Staged","weight":0.830327984681093},
-  {"symbol":"MSTR","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-16 00:00:00","entryPrice":55.22,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Breakeven","orderType":"Limit","signalStatus":"Staged","weight":0.551462994437975},
-  {"symbol":"GILD","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-16 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Profit","orderType":"Market","signalStatus":"Staged","weight":0.291969499186051},
-  {"symbol":"ADBE","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-16 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Profit","orderType":"Market","signalStatus":"Staged","weight":0.068800860601378}
+  {"message":"No signals generated for the latest backtest run","timestamp":"2026-12-18 09:10:05"}
 ]
