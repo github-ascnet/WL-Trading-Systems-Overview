@@ -1,4 +1,5 @@
 ﻿[
+  {"symbol":"URA","entryDate":"2026-12-22","exitDate":null,"entryPrice":30.5626,"exitPrice":null,"qty":2084,"pl":-1141.7846292,"plPercent":-1.79265278477617,"isOpen":true },
   {"symbol":"URA","entryDate":"2026-12-18","exitDate":"2026-12-21","entryPrice":30.3909,"exitPrice":30.82,"qty":2069,"pl":824.485223950004,"plPercent":1.31122984182766,"isOpen":false },
   {"symbol":"URA","entryDate":"2026-12-03","exitDate":"2026-12-04","entryPrice":31.05,"exitPrice":30.44,"qty":2073,"pl":-1328.264385,"plPercent":-2.06359098228663,"isOpen":false },
   {"symbol":"URA","entryDate":"2026-12-01","exitDate":"2026-12-02","entryPrice":30.35,"exitPrice":30.53,"qty":2120,"pl":317.067199999999,"plPercent":0.492784184514002,"isOpen":false },
