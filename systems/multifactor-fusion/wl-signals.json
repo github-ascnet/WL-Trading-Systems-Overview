@@ -1,3 +1,4 @@
 ﻿[
-  {"symbol":"TQQQ","action":"BUY","isEntry":"TRUE","signalDate":"2026-12-22 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Burst Entry","orderType":"MarketClose","signalStatus":"Staged","weight":0.66985287685548}
+  {"symbol":"TQQQ","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-23 00:00:00","entryPrice":59.3606,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Burst Exit - Profit Target","orderType":"Limit","signalStatus":"Staged","weight":0.545620912231971},
+  {"symbol":"TQQQ","action":"BUY","isEntry":"TRUE","signalDate":"2026-12-23 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Trend Entry - Primary","orderType":"Market","signalStatus":"Staged","weight":0.091600687665995}
 ]
