@@ -1,6 +1,6 @@
 ﻿[
-  {"symbol":"IDXX","action":"SELL","isEntry":"FALSE","signalDate":"2026-11-23 00:00:00","entryPrice":700.876245659639,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"","orderType":"Limit","signalStatus":"Staged","weight":0.929566943308523},
-  {"symbol":"APP","action":"SELL","isEntry":"FALSE","signalDate":"2026-11-23 00:00:00","entryPrice":390.281791123122,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"","orderType":"Limit","signalStatus":"Staged","weight":0.766356346996038},
-  {"symbol":"ROP","action":"SELL","isEntry":"FALSE","signalDate":"2026-11-23 00:00:00","entryPrice":479.663280907411,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"","orderType":"Limit","signalStatus":"Staged","weight":0.58745278497007},
-  {"symbol":"GILD","action":"SELL","isEntry":"FALSE","signalDate":"2026-11-23 00:00:00","entryPrice":172.457295927845,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"","orderType":"Limit","signalStatus":"Staged","weight":0.534088372136637}
+  {"symbol":"PANW","action":"BUY","isEntry":"TRUE","signalDate":"2026-12-24 00:00:00","entryPrice":491.214407004008,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"","orderType":"Limit","signalStatus":"Staged","weight":0.89273161787508},
+  {"symbol":"ANT","action":"BUY","isEntry":"TRUE","signalDate":"2026-12-24 00:00:00","entryPrice":151.411416478564,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"","orderType":"Limit","signalStatus":"Staged","weight":0.666727234247191},
+  {"symbol":"WDC","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-24 00:00:00","entryPrice":371.023094644809,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"","orderType":"Limit","signalStatus":"Staged","weight":0.572243712502978},
+  {"symbol":"CSCO","action":"BUY","isEntry":"TRUE","signalDate":"2026-12-24 00:00:00","entryPrice":130.28225094537,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"","orderType":"Limit","signalStatus":"Staged","weight":0.549830949954664}
 ]
