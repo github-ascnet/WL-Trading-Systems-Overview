@@ -1,6 +1,6 @@
 ﻿[
-  {"symbol":"TQQQ","entryDate":"2026-12-24","exitDate":null,"entryPrice":54.14,"exitPrice":null,"qty":581,"pl":-91.2576700000015,"plPercent":-0.290118212042857,"isOpen":true },
-  {"symbol":"TQQQ","entryDate":"2026-12-23","exitDate":null,"entryPrice":53.72,"exitPrice":null,"qty":599,"pl":157.620859999999,"plPercent":0.489836187639611,"isOpen":true },
+  {"symbol":"TQQQ","entryDate":"2026-12-24","exitDate":null,"entryPrice":54.14,"exitPrice":null,"qty":581,"pl":-672.257670000001,"plPercent":-2.13718138160326,"isOpen":true },
+  {"symbol":"TQQQ","entryDate":"2026-12-23","exitDate":null,"entryPrice":53.72,"exitPrice":null,"qty":599,"pl":-441.379140000001,"plPercent":-1.3716679076694,"isOpen":true },
   {"symbol":"TQQQ","entryDate":"2026-11-23","exitDate":"2026-12-01","entryPrice":50,"exitPrice":51.25,"qty":747,"pl":895.933125,"plPercent":2.39875,"isOpen":false },
   {"symbol":"TQQQ","entryDate":"2026-11-23","exitDate":"2026-12-01","entryPrice":50,"exitPrice":51.25,"qty":747,"pl":895.933125,"plPercent":2.39875,"isOpen":false },
   {"symbol":"TQQQ","entryDate":"2026-11-06","exitDate":"2026-11-12","entryPrice":52.62,"exitPrice":57.79,"qty":580,"pl":2966.5811,"plPercent":9.72024895477005,"isOpen":false },
