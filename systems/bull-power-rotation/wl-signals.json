@@ -1,6 +1,6 @@
 ﻿[
-  {"symbol":"UGL","action":"BUY","isEntry":"TRUE","signalDate":"2026-12-24 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Rotation","orderType":"Market","signalStatus":"Staged","weight":0.536682219345891},
-  {"symbol":"ULE","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-24 00:00:00","entryPrice":9.9912,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Stop","orderType":"Stop","signalStatus":"Staged","weight":0.513983720090483},
-  {"symbol":"BITU","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-24 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Rotation","orderType":"Market","signalStatus":"Staged","weight":0.427878013682004},
-  {"symbol":"UBT","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-24 00:00:00","entryPrice":26.1924,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Stop","orderType":"Stop","signalStatus":"Staged","weight":0.358830869439759}
+  {"symbol":"UBT","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-31 00:00:00","entryPrice":26.1924,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Stop","orderType":"Stop","signalStatus":"Staged","weight":0.76716026956342},
+  {"symbol":"EET","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-31 00:00:00","entryPrice":0,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Rotation","orderType":"Market","signalStatus":"Staged","weight":0.73056750317762},
+  {"symbol":"UST","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-31 00:00:00","entryPrice":36.532004,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Stop","orderType":"Stop","signalStatus":"Staged","weight":0.698241846765855},
+  {"symbol":"ULE","action":"SELL","isEntry":"FALSE","signalDate":"2026-12-31 00:00:00","entryPrice":9.9912,"stopPrice":null,"targetPrice":null,"positionSizePercent":null,"signalName":"Stop","orderType":"Stop","signalStatus":"Staged","weight":0.633358416649946}
 ]
